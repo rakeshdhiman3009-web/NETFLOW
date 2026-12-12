@@ -1,0 +1,5 @@
+netflow.properties
+out/
+data/
+reports/*.csv
+reports/*.txt

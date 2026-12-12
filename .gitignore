@@ -1,0 +1,8 @@
+**/node_modules/
+**/out/
+**/netflow.properties
+**/data/
+**/reports/*.csv
+**/reports/*.txt
+frontend/dist/
+frontend/.env
